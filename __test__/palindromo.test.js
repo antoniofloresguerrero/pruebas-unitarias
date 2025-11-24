@@ -10,6 +10,9 @@ test("No es palíndromo", () => {
         expect(palindromo("gato")).toBe("otag");
 
 }) 
+test("Es palidromo",() => {
+        expect(palindromo("ara")).toBe("ara");
+})
 
 
         
